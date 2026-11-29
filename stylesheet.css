@@ -1,0 +1,171 @@
+/* Basic page setup */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: #eaf2ff;
+    background: radial-gradient(circle at top, #18354f, #071521 70%);
+}
+
+/* Headings and text */
+h1,
+h2 {
+    margin: 0;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 64px);
+}
+
+h2 {
+    color: #a8bdd2;
+    font-size: 20px;
+}
+
+p {
+    max-width: 650px;
+    margin: 0;
+    line-height: 1.6;
+    color: #b8c8d8;
+}
+
+/* Shared button style */
+button {
+    min-width: 120px;
+    min-height: 44px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #dc3545;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #ff4d5e;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:disabled {
+    background: #52616f;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transform: none;
+}
+
+/* Home page */
+.heading {
+    color: #ff5a67;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.play-game {
+    min-width: 180px;
+}
+
+.home-img {
+    width: min(380px, 90vw);
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Player setup page */
+.red {
+    color: #ff5a67;
+    letter-spacing: 3px;
+}
+
+.players {
+    width: min(380px, 90vw);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 2px solid #28485f;
+    border-radius: 10px;
+    outline: none;
+    background: #102637;
+    color: white;
+    font-size: 16px;
+}
+
+input:focus {
+    border-color: #ff5a67;
+}
+
+.add-player {
+    background: #245d83;
+}
+
+.add-player:hover {
+    background: #347dab;
+}
+
+/* Role and word page */
+.name {
+    color: #ff5a67;
+}
+
+.word {
+    min-width: 220px;
+    background: #72bef076;
+    min-height: 100px;
+    font-size: 30px;
+}
+
+.word:hover {
+    background: #347dab;
+}
+
+/* Voting page */
+.vote-btn {
+    width: min(500px, 90vw);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 12px;
+}
+
+.vote-btn button {
+    width: 100%;
+    min-height: 70px;
+    background: #245d83;
+    font-size: 18px;
+}
+
+.vote-btn button:hover {
+    background: #347dab;
+}
+
+.vote-btns button {
+    margin: 5px;
+}
+
+.vote-p {
+    font-size: 25px;
+}

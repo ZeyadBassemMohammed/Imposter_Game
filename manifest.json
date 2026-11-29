@@ -1,0 +1,11 @@
+{
+  "name": "Imposter Game",
+  "short_name": "Imposter",
+  "start_url": "./",
+  "display": "standalone",
+  "icons": [{
+    "src": "images/imposter%20image.png",
+    "sizes": "1200x630",
+    "type": "image/png"
+  }]
+}
